@@ -35,7 +35,8 @@ jobs:
           rm -rf app/www/*
           rsync -av --exclude='app' --exclude='.git' --exclude='.github' ./ app/www/
 
-          # 3. Add Custom Icon to Config if icon.png exists
+          # 3. Set Landscape Orientation & Custom Icon in config.xml
+          sed -i '/<\/widget>/i \    <preference name="Orientation" value="landscape" />' app/config.xml
           if [ -f "icon.png" ]; then
             cp icon.png app/www/icon.png
             sed -i '/<\/widget>/i \    <icon src="www/icon.png" />' app/config.xml
