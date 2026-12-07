@@ -29,7 +29,7 @@ jobs:
           npm install -g cordova
 
           # 1. Create Cordova project
-          cordova create app com.avelia.oceanking "OCEAN KING"
+          cordova create app com.avelia.oceanking2 "OCEAN KING 2"
 
           # 2. Copy ALL HTML, CSS, JS and media files to www folder
           rm -rf app/www/*
