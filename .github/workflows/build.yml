@@ -29,7 +29,7 @@ jobs:
           npm install -g cordova
 
           # 1. Create Cordova project
-          cordova create app com.sheru.fast "SHERU FAST & FURIOS"
+          cordova create app com.sheru.fast2 "SHERU FAST & FURIOS 2"
 
           # 2. Copy ALL HTML, CSS, JS and media files to www folder
           rm -rf app/www/*
